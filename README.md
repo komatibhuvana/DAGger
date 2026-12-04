@@ -1,7 +1,7 @@
 # DAGger — Masters Project
 
 Debugging and observability for asynchronous multi-agent workflows.
-The first demo runs the complete existing application: LangGraph agents → Python SDK →
+The first demo runs the existing application: LangGraph agents → Python SDK →
 gRPC collector → ClickHouse → reconstruction/analysis worker → FastAPI → React dashboard.
 
 ## Run the demo
